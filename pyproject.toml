@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wuzapi-sdk"
+version = "0.1.0"
+description = "Python client & service SDK for WuzAPI (WhatsApp HTTP gateway)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Reza Faisal" }]
+dependencies = [
+    "httpx>=0.24",
+    "pydantic>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/rezaafaisal/wuzapi-python-sdk"
+Repository = "https://github.com/rezaafaisal/wuzapi-python-sdk"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wuzapi_sdk"]
